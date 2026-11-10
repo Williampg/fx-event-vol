@@ -1,0 +1,4 @@
+outcome,coef,se,p,observations,events
+Log option breakeven,-0.004,0.0404,0.9216,80,35
+Log absolute move,-0.0721,0.1308,0.5813,80,35
+Seller gain (bp),6.1578,5.2267,0.2387,80,35

@@ -1,0 +1,49 @@
+date,bank,pair,time_utc,source
+2024-11-07,BoE,GBPUSD,12:00,not confirmed on an official page; check against the 2024 MPC calendar
+2024-12-19,BoE,GBPUSD,12:00,not confirmed on an official page; check against the 2024 MPC calendar
+2025-02-06,BoE,GBPUSD,12:00,https://www.bankofengland.co.uk/news/2024/september/monetary-policy-committee-dates-for-2025
+2025-03-20,BoE,GBPUSD,12:00,https://www.bankofengland.co.uk/news/2024/september/monetary-policy-committee-dates-for-2025
+2025-05-08,BoE,GBPUSD,11:00,https://www.bankofengland.co.uk/news/2024/september/monetary-policy-committee-dates-for-2025
+2025-06-19,BoE,GBPUSD,11:00,https://www.bankofengland.co.uk/news/2024/september/monetary-policy-committee-dates-for-2025
+2025-08-07,BoE,GBPUSD,11:00,https://www.bankofengland.co.uk/news/2024/september/monetary-policy-committee-dates-for-2025
+2025-09-18,BoE,GBPUSD,11:00,https://www.bankofengland.co.uk/news/2024/september/monetary-policy-committee-dates-for-2025
+2025-11-06,BoE,GBPUSD,12:00,https://www.bankofengland.co.uk/news/2024/september/monetary-policy-committee-dates-for-2025
+2025-12-18,BoE,GBPUSD,12:00,https://www.bankofengland.co.uk/news/2024/september/monetary-policy-committee-dates-for-2025
+2026-02-05,BoE,GBPUSD,12:00,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+2026-03-19,BoE,GBPUSD,12:00,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+2026-04-30,BoE,GBPUSD,11:00,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+2026-06-18,BoE,GBPUSD,11:00,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+2026-07-30,BoE,GBPUSD,11:00,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+2026-09-17,BoE,GBPUSD,11:00,https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates
+2024-12-12,ECB,EURUSD,13:15,inferred from the rate change effective 18 Dec 2024 at https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+2025-01-30,ECB,EURUSD,13:15,inferred from the rate change effective 5 Feb 2025 at the same ECB page
+2025-03-06,ECB,EURUSD,13:15,inferred from the rate change effective 12 Mar 2025 at the same ECB page
+2025-04-17,ECB,EURUSD,12:15,inferred from the rate change effective 23 Apr 2025 at the same ECB page
+2025-06-05,ECB,EURUSD,12:15,inferred from the rate change effective 11 Jun 2025 at the same ECB page
+2025-07-24,ECB,EURUSD,12:15,not confirmed on an official page; check against the 2025 ECB calendar
+2025-09-11,ECB,EURUSD,12:15,not confirmed on an official page; check against the 2025 ECB calendar
+2025-10-30,ECB,EURUSD,13:15,not confirmed on an official page; check against the 2025 ECB calendar
+2025-12-18,ECB,EURUSD,13:15,https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250424~2643533670.en.html
+2026-02-05,ECB,EURUSD,13:15,https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg260305~4a9b7afe1c.en.html
+2026-03-19,ECB,EURUSD,13:15,https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg260416~6a27b0c258.en.html
+2026-04-30,ECB,EURUSD,12:15,https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg260528~a93230dc4b.en.html
+2026-06-11,ECB,EURUSD,12:15,https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg260709~0e7f8241c9.en.html
+2026-07-23,ECB,EURUSD,12:15,https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg260827~f06c21fd54.en.html
+2026-09-10,ECB,EURUSD,12:15,https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261008~a10153d090.en.html
+2026-10-29,ECB,EURUSD,13:15,https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250424~2643533670.en.html
+2024-12-19,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2024/index.htm
+2025-01-24,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/index.htm
+2025-03-19,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/index.htm
+2025-05-01,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/index.htm
+2025-06-17,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/index.htm
+2025-07-31,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/index.htm
+2025-09-19,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/index.htm
+2025-10-30,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/index.htm
+2025-12-19,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmdeci/state_2025/index.htm
+2026-01-23,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+2026-03-19,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+2026-04-28,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+2026-06-16,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+2026-07-31,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+2026-09-18,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+2026-10-30,BoJ,USDJPY,03:30,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm

@@ -1,0 +1,4 @@
+hedging,mean_no_event_bp,se,event_effect_bp,effect_se,effect_p
+Every 15 minutes,-1.4809,0.711,-1.0563,1.2421,0.3951
+Every hour,-2.4822,0.6546,-0.0955,1.2718,0.9402
+Once a day,-2.1442,0.8918,1.5392,2.0967,0.4629

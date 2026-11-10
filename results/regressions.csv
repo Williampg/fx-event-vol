@@ -1,0 +1,11 @@
+model,sample,term,coef,se,p,units,clusters
+Pooled,"All pairs, all tenors",Any event,0.0079,0.0552,0.8861,5331,104
+By type,"All pairs, all tenors",CPI,-0.0979,0.0557,0.0791,5331,104
+By type,"All pairs, all tenors",NFP,0.0647,0.071,0.3623,5331,104
+By type,"All pairs, all tenors",FOMC,0.0996,0.0836,0.2335,5331,104
+By pair,EURUSD,Any event,-0.017,0.0552,0.7574,2330,103
+By pair,GBPUSD,Any event,-0.0273,0.0518,0.5988,866,102
+By pair,USDJPY,Any event,0.0475,0.0902,0.5982,2135,103
+By tenor,Up to 3 days,Any event,-0.0671,0.068,0.3232,1301,104
+By tenor,3-7 days,Any event,-0.0014,0.0591,0.981,1598,104
+By tenor,7-14 days,Any event,0.0469,0.0603,0.4373,2432,104

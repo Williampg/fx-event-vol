@@ -1,0 +1,6 @@
+claim,estimate,p,holm_p
+"Event premium, CPI",126.608,0.7992,1.0
+"Event premium, NFP",-792.2201,0.4029,1.0
+"Event premium, FOMC",99.1693,0.8542,1.0
+"Hedged gain, event effect",-0.0955,0.9402,1.0
+"Log variance ratio, event effect",0.0079,0.8861,1.0

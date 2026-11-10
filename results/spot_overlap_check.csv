@@ -1,0 +1,10 @@
+source,pair,minutes_in_both,mean_abs_gap_pips,return_correlation,variance_ratio_candle_to_thesis
+Dukascopy,EURUSD,3874,0.0,1.0,1.0
+IBKR,EURUSD,529729,0.1508,0.9883,1.0072
+"IBKR, against the combined series",EURUSD,650548,0.1492,0.9871,1.0071
+Dukascopy,USDJPY,7005,0.0,1.0,1.0
+IBKR,USDJPY,560475,0.1045,0.9959,1.0012
+"IBKR, against the combined series",USDJPY,681403,0.1018,0.9959,1.0008
+Dukascopy,GBPUSD,6990,0.0,1.0,1.0
+IBKR,GBPUSD,567887,0.1771,0.9846,1.005
+"IBKR, against the combined series",GBPUSD,688699,0.1752,0.9835,1.0052

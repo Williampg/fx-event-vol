@@ -1,0 +1,10 @@
+,value
+units_in_both,5326.0
+units_only_main,5.0
+units_only_ibkr,906.0
+correlation_log_vr,0.9794
+mean_log_vr_gap,-0.0046
+event_effect_on_shared_units,-0.0018
+se_on_shared_units,0.0548
+share_with_event_only_ibkr,0.489
+share_with_event_main,0.5132

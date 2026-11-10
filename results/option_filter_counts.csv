@@ -1,0 +1,8 @@
+step,EURUSD,USDJPY,GBPUSD
+vanilla_rows,393534,317917,94735
+new_trades,266349,211823,67055
+after_error_removal,261074,207780,65734
+executed_near_report_date,252406,200127,63786
+has_strike_premium_notional,244670,197156,60336
+strike_in_range,244475,187252,56726
+not_package_or_prime_brokerage,59356,46845,11815
