@@ -1,6 +1,6 @@
 # Are FX Options Overpriced Around Macro Events? Evidence from the Public Swap Tape
 
-William Pham Grevskott, November 2026. The paper is [`paper.pdf`](paper.pdf); its LaTeX source is in `report/`.
+William Pham Grevskott, November 2026. The paper is [`paper.pdf`](paper.pdf).
 
 DTCC's public swap files include the strike, premium, notional, expiry and timestamp of individual OTC FX option trades, which is enough to recover implied volatility from real trades at no cost. This project uses them to ask whether short-dated EUR/USD, USD/JPY and GBP/USD options overcharge for scheduled US macro releases, by comparing the variance priced for each CPI, payrolls and FOMC release with the variance the release delivers. It follows on from my MSc thesis, which found that Kalshi prediction markets price these releases accurately but do not help forecast the FX jumps around them.
 
@@ -25,7 +25,6 @@ src/data/     downloads DTCC files, rates and spot, builds clean option tables
 src/analysis/ option pricing, event study, straddles, Kalshi test and further tests
 src/report/   tables, figures and the LaTeX build
 results/      output tables
-report/       LaTeX source, generated tables and figures
 tests/        unit tests
 ```
 
